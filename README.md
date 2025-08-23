@@ -26,7 +26,7 @@ terraform init
 
 2. Setup required resources
 
-Add S3 bucket and DynamoDB tables to the AWS account you are using. After that import them using following commands:
+Add S3 bucket and DynamoDB table resources to the AWS account you are using. After that import them using following commands:
 
 ```bash
 terraform import aws_s3_bucket.sample-modular-terraform-state sample-modular-terraform-state
